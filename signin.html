@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sign in | Yebo Apply</title>
-<meta name="description" content="Sign in to Yebo Apply. Accounts are not open yet, this is a preview.">
+<meta name="description" content="Sign in to your Yebo Apply account.">
 <meta name="theme-color" content="#10402D">
 <meta name="robots" content="noindex">
 <link rel="icon" href="favicon.ico" sizes="32x32">
@@ -18,7 +18,7 @@
 <div class="statusbar">
   <div class="wrap">
     <span class="dot" aria-hidden="true"></span>
-    <span><strong>In maintenance.</strong> <span class="sb-hide-sm">Accounts are not open yet.</span> This page is a preview.</span>
+    <span><strong>In maintenance.</strong> <span class="sb-hide-sm">The app is still being built.</span> Sign in to see your account.</span>
   </div>
 </div>
 
@@ -31,7 +31,7 @@
     </a>
     <div class="side-body">
       <h2>Welcome back. Your search is <span class="ital">waiting.</span></h2>
-      <p>Your CV, your letters and every application you have sent, in one place. Nothing goes out until you say so.</p>
+      <p>Your CV, your letters and every application you have sent, in one place. Applications go out inside the rules we agree with you.</p>
       <ul class="side-list">
         <li>
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 13l5 5 11-13" stroke="#FFE24A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -39,15 +39,15 @@
         </li>
         <li>
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 13l5 5 11-13" stroke="#FFE24A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span>Change your rules whenever you like.</span>
+          <span>Ask us to change your rules whenever you like.</span>
         </li>
         <li>
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 13l5 5 11-13" stroke="#FFE24A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span>Stop everything with one switch.</span>
+          <span>Ask us to stop everything, and it stops.</span>
         </li>
       </ul>
     </div>
-    <p class="side-foot">Still being built. Signing in does nothing yet.</p>
+    <p class="side-foot">Still being built. Your account is real; the app itself opens when it is ready.</p>
   </aside>
 
   <main class="auth-main">
@@ -58,39 +58,25 @@
       </a>
 
       <h1>Sign in</h1>
-      <p class="auth-sub">Your account page will open here once the app is ready.</p>
+      <p class="auth-sub">Your account page shows where your search stands while the app is being built.</p>
 
-      <div class="notice">
-        <span aria-hidden="true">&#9888;</span>
-        <span><strong>Preview only.</strong> There are no accounts to sign in to yet, and no password box: you pick your password when accounts open. This is the screen you will use on opening day.</span>
-      </div>
-
-      <form class="auth-form" id="signin-form" novalidate>
+      <form class="auth-form" id="login-form" action="https://yebo-apply-admin.yeboapply.workers.dev/login" method="post">
         <div class="field">
           <label for="email">Email</label>
           <input class="input" id="email" name="email" type="email" inputmode="email" autocomplete="username" placeholder="you@gmail.com" required>
-          <p class="field-error" id="email-error">That email does not look right. Check it and try again.</p>
         </div>
 
-        <button class="btn btn-primary btn-block" type="submit" id="signin-submit">
-          <span class="spinner" aria-hidden="true"></span>
+        <div class="field">
+          <label for="password">Password</label>
+          <input class="input" id="password" name="password" type="password" autocomplete="current-password" required>
+        </div>
+
+        <button class="btn btn-primary btn-block" type="submit" id="login-submit">
           <span class="btn-label">Sign in</span>
         </button>
       </form>
 
-      <div class="result" id="signin-result" role="status" aria-live="polite">
-        <div class="result-top">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="#10402D" stroke-width="1.6"/><path d="M12 7.5v5.5m0 3.2v.1" stroke="#10402D" stroke-width="2.2" stroke-linecap="round"/></svg>
-          <h2>Not open yet.</h2>
-        </div>
-        <p>The form is live, but there is no account behind it while we are in maintenance. Nothing was checked and nothing was stored.</p>
-        <div class="result-actions">
-          <a class="btn btn-ghost" href="signup.html">See the sign-up</a>
-          <a class="btn btn-ghost" href="index.html">Back to the site</a>
-        </div>
-      </div>
-
-      <p class="form-foot">New here? <a href="signup.html">Send your details</a></p>
+      <p class="form-foot">New here? <a href="signup.html">Create your account</a></p>
     </div>
   </main>
 
