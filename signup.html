@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create your account | Yebo Apply</title>
+<meta name="description" content="Create a Yebo Apply account. Accounts are not open yet, this is a preview.">
+<meta name="theme-color" content="#10402D">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2314170F'/%3E%3Cpath d='M8 17l6 6 11-13' fill='none' stroke='%23FFE24A' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="auth-page">
+
+<div class="statusbar">
+  <div class="wrap">
+    <span class="dot" aria-hidden="true"></span>
+    <span><strong>In maintenance.</strong> <span class="sb-hide-sm">Accounts are not open yet.</span> This page is a preview.</span>
+  </div>
+</div>
+
+<div class="auth-shell">
+
+  <aside class="auth-side">
+    <a class="brand" href="index.html">
+      <span class="tick" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 13l5 5 11-13" stroke="#FFE24A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      yebo<span class="thin">apply</span>
+    </a>
+    <div class="side-body">
+      <h2>One account, and your whole job search in <span class="ital">one place.</span></h2>
+      <p>Your CV, a letter for each role, and the applications you have sent. All of it under rules you set.</p>
+      <ul class="side-list">
+        <li>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 13l5 5 11-13" stroke="#FFE24A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>You approve the rules before anything is sent.</span>
+        </li>
+        <li>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 13l5 5 11-13" stroke="#FFE24A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>You can stop it whenever you want.</span>
+        </li>
+        <li>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 13l5 5 11-13" stroke="#FFE24A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>R200 for all of it, once accounts open.</span>
+        </li>
+      </ul>
+    </div>
+    <p class="side-foot">Still being built. Nothing on this page is saved yet.</p>
+  </aside>
+
+  <main class="auth-main">
+    <div class="auth-panel">
+      <a class="back" href="index.html">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Back to Yebo Apply
+      </a>
+
+      <h1>Create your account</h1>
+      <p class="auth-sub">This is what signing up will look like. We are still building the app, so accounts are not open yet.</p>
+
+      <div class="notice">
+        <span aria-hidden="true">&#9888;</span>
+        <span><strong>Preview only.</strong> Nothing you type here is saved, and no account is created. When we open, this page will be the real thing.</span>
+      </div>
+
+      <form class="auth-form" id="signup-form" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input class="input" id="name" name="name" type="text" autocomplete="name" placeholder="e.g. Thabo Mokoena" required>
+          <p class="field-error" id="name-error">Put your name in, the way it should appear on your CV.</p>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input class="input" id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@gmail.com" required>
+          <p class="field-error" id="email-error">That email does not look right. Check it and try again.</p>
+        </div>
+
+        <div class="field">
+          <label for="phone">WhatsApp number <span class="hint">so we can tell you when we open</span></label>
+          <input class="input" id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="061 495 1289" required>
+          <p class="field-error" id="phone-error">Use a South African mobile number, like 061 495 1289.</p>
+        </div>
+
+        <div class="field">
+          <label for="password">Password <span class="hint">8 characters or more</span></label>
+          <div class="input-wrap">
+            <input class="input" id="password" name="password" type="password" autocomplete="new-password" placeholder="Pick something you will remember" required minlength="8">
+            <button class="toggle-pw" type="button" data-target="password" aria-label="Show password">Show</button>
+          </div>
+          <p class="field-error" id="password-error">Make it at least 8 characters.</p>
+        </div>
+
+        <label class="check">
+          <input type="checkbox" id="agree" name="agree">
+          <span>I understand nothing is sent on my behalf until I approve the rules.</span>
+        </label>
+        <p class="field-error" id="agree-error" style="margin-top:-14px;margin-bottom:16px">Tick the box to carry on.</p>
+
+        <button class="btn btn-primary btn-block" type="submit" id="signup-submit">
+          <span class="spinner" aria-hidden="true"></span>
+          <span class="btn-label">Create account</span>
+        </button>
+      </form>
+
+      <div class="result" id="signup-result" role="status" aria-live="polite">
+        <div class="result-top">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="#10402D" stroke-width="1.6"/><path d="M7.5 12.5l3 3 6-7" stroke="#10402D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h2 id="result-title">That is the whole sign-up.</h2>
+        </div>
+        <p id="result-body">Nothing was saved, because accounts are not open yet. When Yebo Apply opens, this is exactly where your account gets created.</p>
+        <div class="result-actions">
+          <a class="btn btn-ghost" href="index.html">Back to the site</a>
+          <a class="btn btn-ghost" href="signin.html">See the sign-in</a>
+        </div>
+      </div>
+
+      <p class="form-foot">Already have an account? <a href="signin.html">Sign in</a></p>
+    </div>
+  </main>
+
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
