@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Create your account | Yebo Apply</title>
-<meta name="description" content="Create a Yebo Apply account. Accounts are not open yet, this is a preview.">
+<meta name="description" content="Sign up for Yebo Apply. Accounts are not open yet: send your details and we will message you when they are.">
 <meta name="theme-color" content="#10402D">
 <meta name="robots" content="noindex">
 <link rel="icon" href="favicon.ico" sizes="32x32">
@@ -47,7 +47,7 @@
         </li>
       </ul>
     </div>
-    <p class="side-foot">Still being built. Nothing on this page is saved yet.</p>
+    <p class="side-foot">Still being built. Your details go to Yebo Apply, and nothing else happens until accounts open.</p>
   </aside>
 
   <main class="auth-main">
@@ -58,11 +58,11 @@
       </a>
 
       <h1>Create your account</h1>
-      <p class="auth-sub">This is what signing up will look like. We are still building the app, so accounts are not open yet.</p>
+      <p class="auth-sub">Accounts are not open yet. Put your details in and we will message you on WhatsApp when they are.</p>
 
       <div class="notice">
         <span aria-hidden="true">&#9888;</span>
-        <span><strong>Preview only.</strong> Nothing you type here is saved, and no account is created. There is no password box yet: you pick your password when accounts open. When we open, this page will be the real thing.</span>
+        <span><strong>Your details are saved.</strong> They come straight to Yebo Apply so we can message you when accounts open. There is no password box yet: you pick your password when accounts open.</span>
       </div>
 
       <form class="auth-form" id="signup-form" novalidate>
@@ -92,16 +92,17 @@
 
         <button class="btn btn-primary btn-block" type="submit" id="signup-submit">
           <span class="spinner" aria-hidden="true"></span>
-          <span class="btn-label">Create account</span>
+          <span class="btn-label">Send my details</span>
         </button>
+        <p class="field-error" id="signup-send-error">That did not go through. Check your connection and try again.</p>
       </form>
 
       <div class="result" id="signup-result" role="status" aria-live="polite">
         <div class="result-top">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="#10402D" stroke-width="1.6"/><path d="M7.5 12.5l3 3 6-7" stroke="#10402D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <h2 id="result-title">That is the whole sign-up.</h2>
+          <h2 id="result-title">Thank you.</h2>
         </div>
-        <p id="result-body">Nothing was saved, because accounts are not open yet. When Yebo Apply opens, this is exactly where your account gets created.</p>
+        <p id="result-body">Your details are with Yebo Apply. We will message you on WhatsApp when accounts open. Nothing is sent on your behalf until you approve the rules.</p>
         <div class="result-actions">
           <a class="btn btn-ghost" href="index.html">Back to the site</a>
           <a class="btn btn-ghost" href="signin.html">See the sign-in</a>
@@ -114,7 +115,6 @@
 
 </div>
 
-<script src="assets/app.js?v=2"></script>
+<script src="assets/app.js?v=3"></script>
 </body>
 </html>
-
