@@ -1,8 +1,15 @@
 # Yebo Apply — first shell
 
 Static preview of the Yebo Apply site: landing page, sign-up and sign-in.
-Nothing here is live, nothing is published, and no third-party accounts were
-created. It runs straight from a folder, no build step.
+Published on GitHub Pages as a preview: https://luvuyo-cyber25.github.io/yebo-apply/
+
+Every page is `noindex` and every page says it is in maintenance. Nothing on
+the site creates an account, takes a payment or sends an application, because
+there is no backend at all.
+
+Published build note: the fonts come from the Google Fonts CDN (see
+`assets/fonts.css`) instead of the local woff2 files, so the repository stays
+text only. Same three families, same look.
 
 ## Files
 
@@ -12,8 +19,8 @@ signup.html     create account screen
 signin.html     sign in screen
 assets/style.css
 assets/app.js   form validation + "not open yet" states, no backend
-assets/fonts.css, assets/fonts/*.woff2   Space Grotesk, Inter, Instrument Serif (OFL)
-screenshots/    desktop, tablet and phone renders
+assets/fonts.css   Space Grotesk, Inter, Instrument Serif, loaded from Google Fonts
+screenshots/    desktop, tablet and phone renders (kept in the local project, not published)
 ```
 
 Open `index.html` in a browser. Everything is relative, so the folder can be
