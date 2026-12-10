@@ -1,11 +1,12 @@
 /* Yebo Apply - shell behaviour.
-   No backend, no auth provider. Forms validate, show a loading state and then
-   tell the truth: nothing is saved while the app is in maintenance. */
+   The sign-up form posts to the Yebo Apply backend and tells the truth about
+   what happened. The sign-in form is still a preview: accounts open later. */
 
 (function () {
   'use strict';
 
   var EMAIL = /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i;
+  var SIGNUP_ENDPOINT = 'https://yebo-apply-admin.yeboapply.workers.dev/api/apply';
   var SA_PHONE = /^(?:\+27|0)\s?[6-8][0-9]\s?[0-9]{3}\s?[0-9]{4}$/;
 
   function $(id) { return document.getElementById(id); }
@@ -136,15 +137,39 @@
       btn.setAttribute('aria-busy', 'true');
       btn.disabled = true;
 
-      // Stand-in for the real account call. There is no backend yet.
-      window.setTimeout(function () {
-        var name = $('name').value.trim().split(/\s+/)[0];
+      var payload = {
+        name: $('name').value.trim(),
+        email: $('email').value.trim(),
+        phone: $('phone').value.trim(),
+        consent: $('agree').checked,
+        website: ''
+      };
+
+      var done = function (ok) {
+        var first = payload.name.split(/\s+/)[0];
+        var title = $('result-title');
         var body = $('result-body');
-        if (name) {
-          body.textContent = 'Nothing was saved, ' + name + ', because accounts are not open yet. When Yebo Apply opens, this is exactly where your account gets created.';
+        if (ok) {
+          if (title) title.textContent = first ? 'Thank you, ' + first + '.' : 'Thank you.';
+          body.textContent = 'Your details are with Yebo Apply. We will message you on WhatsApp when accounts open. Nothing is sent on your behalf until you approve the rules.';
+          finish(btn, signup, $('signup-result'), true);
+        } else {
+          btn.removeAttribute('aria-busy');
+          btn.disabled = false;
+          var err = $('signup-send-error');
+          if (err) err.classList.add('show');
         }
-        finish(btn, signup, $('signup-result'), true);
-      }, 850);
+      };
+
+      fetch(SIGNUP_ENDPOINT, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify(payload)
+      }).then(function (r) {
+        return r.json().catch(function () { return {}; }).then(function (data) {
+          done(r.ok && data && data.ok === true);
+        });
+      }).catch(function () { done(false); });
     });
   }
 
