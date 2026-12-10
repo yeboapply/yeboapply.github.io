@@ -3,129 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Create your account | Yebo Apply</title>
-<meta name="description" content="Create your Yebo Apply account. The app is in maintenance while it is built; your own page shows where things stand.">
-<meta name="theme-color" content="#10402D">
+<title>Yebo Apply</title>
 <meta name="robots" content="noindex">
-<link rel="icon" type="image/png" sizes="16x16" href="https://yebo-apply-admin.yeboapply.workers.dev/icon-16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="https://yebo-apply-admin.yeboapply.workers.dev/icon-32.png">
-<link rel="icon" type="image/png" sizes="48x48" href="https://yebo-apply-admin.yeboapply.workers.dev/icon-48.png">
-<link rel="apple-touch-icon" sizes="180x180" href="https://yebo-apply-admin.yeboapply.workers.dev/apple-touch-icon.png">
-<link rel="manifest" href="site.webmanifest">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="canonical" href="https://yebo-apply-admin.yeboapply.workers.dev/signup">
+<meta http-equiv="refresh" content="0; url=https://yebo-apply-admin.yeboapply.workers.dev/signup">
+<script>location.replace('https://yebo-apply-admin.yeboapply.workers.dev/signup');</script>
+<style>body{font:16px/1.6 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#f7f5ec;color:#14170f;margin:0;padding:44px 22px;max-width:640px}a{color:#10402d}</style>
 </head>
-<body class="auth-page">
-
-<div class="statusbar">
-  <div class="wrap">
-    <span class="dot" aria-hidden="true"></span>
-    <span><strong>In maintenance.</strong> <span class="sb-hide-sm">The app is still being built.</span> You can create your account now.</span>
-  </div>
-</div>
-
-<div class="auth-shell">
-
-  <aside class="auth-side">
-    <a class="brand" href="index.html">
-      <img class="brand-mark" src="https://yebo-apply-admin.yeboapply.workers.dev/icon-192.png" width="28" height="28" alt="" aria-hidden="true">
-      yebo<span class="thin">apply</span>
-    </a>
-    <div class="side-body">
-      <h2>One account, and your whole job search in <span class="ital">one place.</span></h2>
-      <p>Your CV, a letter for each role, and the applications you have sent, all in one account.</p>
-      <ul class="side-list">
-        <li>
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 13l5 5 11-13" stroke="#FFE24A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span>Yebo Apply sets your rules with you before anything is sent.</span>
-        </li>
-        <li>
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 13l5 5 11-13" stroke="#FFE24A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span>You can stop it whenever you want.</span>
-        </li>
-        <li>
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 13l5 5 11-13" stroke="#FFE24A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span>R200 a month, and nothing is charged yet.</span>
-        </li>
-      </ul>
-    </div>
-    <p class="side-foot">Still being built. Your account is real from today; the app itself opens when it is ready.</p>
-  </aside>
-
-  <main class="auth-main">
-    <div class="auth-panel">
-      <a class="back" href="index.html">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        Back to Yebo Apply
-      </a>
-
-      <h1>Create your account</h1>
-      <p class="auth-sub">The app is still being built. Your account is real from today, and your own page shows where things stand.</p>
-
-      <div class="notice">
-        <span aria-hidden="true">&#9888;</span>
-        <span><strong>Your account is created straight away.</strong> Pick a password you will remember: it is stored only as a hash, never as text, and nobody at Yebo Apply can read it.</span>
-      </div>
-
-      <p class="field-error" id="signup-error" style="display:none"></p>
-
-      <form class="auth-form" id="account-form" action="https://yebo-apply-admin.yeboapply.workers.dev/signup" method="post">
-        <div class="field">
-          <label for="name">Full name</label>
-          <input class="input" id="name" name="name" type="text" autocomplete="name" placeholder="e.g. Thabo Mokoena" required>
-          <p class="field-error" id="name-error">Put your name in, the way it should appear on your CV.</p>
-        </div>
-
-        <div class="field">
-          <label for="email">Email</label>
-          <input class="input" id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@gmail.com" required>
-          <p class="field-error" id="email-error">That email does not look right. Check it and try again.</p>
-        </div>
-
-        <div class="field">
-          <label for="phone">WhatsApp number</label>
-          <input class="input" id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="061 495 1289" required>
-          <p class="field-error" id="phone-error">Use a South African mobile number, like 061 495 1289.</p>
-        </div>
-
-        <div class="field">
-          <label for="password">Password <span class="hint">at least 8 characters</span></label>
-          <input class="input" id="password" name="password" type="password" autocomplete="new-password" minlength="8" required>
-        </div>
-
-        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-
-        <label class="check">
-          <input type="checkbox" id="agree" name="consent" required>
-          <span>I agree to Yebo Apply holding my details and applying for jobs for me. I can ask them to stop at any time.</span>
-        </label>
-
-        <button class="btn btn-primary btn-block" type="submit" id="account-submit">
-          <span class="btn-label">Create my account</span>
-        </button>
-      </form>
-
-      <p class="form-foot">Already have an account? <a href="signin.html">Sign in</a></p>
-    </div>
-  </main>
-
-</div>
-
-<script>
-  (function () {
-    var codes = {
-      name: 'Put your name in, the way it should appear on your CV.',
-      email: 'That email does not look right. Check it and try again.',
-      phone: 'Use a South African mobile number, like 061 495 1289.',
-      password: 'Your password needs at least 8 characters.',
-      consent: 'Tick the box to carry on.',
-      exists: 'There is already an account with that email. Sign in instead.',
-      rate: 'Too many tries from this connection. Wait a few minutes and try again.'
-    };
-    var e = new URLSearchParams(window.location.search).get('e');
-    var box = document.getElementById('signup-error');
-    if (e && codes[e] && box) { box.textContent = codes[e]; box.style.display = 'block'; box.classList.add('show'); }
-  })();
-</script>
-<script src="assets/app.js?v=3"></script>
+<body>
+<p>Yebo Apply is at its new address. Taking you there now.</p>
+<p>If nothing happens, <a href="https://yebo-apply-admin.yeboapply.workers.dev/signup">tap here</a>.</p>
 </body>
 </html>
