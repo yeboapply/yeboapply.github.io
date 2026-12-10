@@ -76,10 +76,12 @@
     } else { setError(phone, $('phone-error'), ''); }
 
     var pw = $('password');
-    if (pw.value.length < 8) {
-      setError(pw, $('password-error'), 'Make it at least 8 characters.');
-      ok = false;
-    } else { setError(pw, $('password-error'), ''); }
+    if (pw) {
+      if (pw.value.length < 8) {
+        setError(pw, $('password-error'), 'Make it at least 8 characters.');
+        ok = false;
+      } else { setError(pw, $('password-error'), ''); }
+    }
 
     var agree = $('agree');
     var agreeErr = $('agree-error');
@@ -100,10 +102,12 @@
     } else { setError(email, $('email-error'), ''); }
 
     var pw = $('password');
-    if (pw.value.length < 1) {
-      setError(pw, $('password-error'), 'Put your password in.');
-      ok = false;
-    } else { setError(pw, $('password-error'), ''); }
+    if (pw) {
+      if (pw.value.length < 1) {
+        setError(pw, $('password-error'), 'Put your password in.');
+        ok = false;
+      } else { setError(pw, $('password-error'), ''); }
+    }
 
     return ok;
   }
